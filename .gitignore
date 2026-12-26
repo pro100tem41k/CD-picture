@@ -1,0 +1,11 @@
+# личные рабочие заметки и замеры конкретного диска
+CD Risunok svodka.md
+izmerenie/*_cd_numbers.json
+# копии чужих проектов (ссылки на оригиналы в README)
+downloads/
+# служебное
+.DS_Store
+__pycache__/
+*.pyc
+results/
+*.iso

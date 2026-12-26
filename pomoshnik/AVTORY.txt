@@ -1,0 +1,14 @@
+Помощник CD Risunok: чтение привода для CD Risunok.html. Только чтение диска.
+
+Основан на чужом открытом коде (лицензия GPL-3.0-or-later, текст в LICENSE):
+- discprobe-macos, NaiveTomcat: https://github.com/NaiveTomcat/discprobe-macos
+  (папка discprobe/ и discprobe-spt.c скопированы без изменений, коммит в .discprobe-macos-commit)
+- disc-probe, Ashley-QwQ: https://github.com/Ashley-QwQ/disc-probe
+  (модель положения сектора на CD перенесена в server.py)
+
+server.py тоже распространяется по GPL-3.0-or-later.
+
+Изменения относительно discprobe-macos (в server.py, исходники не тронуты):
+- порог «ответ из памяти привода» поднят с 3 до 10 мс: USB SuperDrive отвечает из памяти за ~3,3 мс;
+- лесенка geo переделана под CD (сектор вместо блока DVD, положение по cd.read_end_bits из disc-probe);
+- маленький веб-сервер на 127.0.0.1:8743 для кнопки «Прочитать диск».
